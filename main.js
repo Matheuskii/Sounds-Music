@@ -43,17 +43,8 @@ document.querySelector('.tecla_psh').onclick = Psh;
 document.querySelector('.tecla_tic').onclick = Tic;
 document.querySelector('.tecla_tom').onclick = Tom;*/
 
-function tocaSom(seletorAudio) {
-  const elemento = document.querySelector(seletorAudio);
-  console.log(elemento);
 
-  if (!elemento || !elemento.play) {
-    alert("Botão clicado, configurado errado!");
-    return;
-  }
 
-  elemento.play();
-}
 
 /*
 document.querySelector('.tecla_pom').onclick = () => tocaSom('#som_tecla_pm');
@@ -85,6 +76,22 @@ console.log(instrumento)
    l() =>{tocaSom(`#som_tecla_${instrumento}`)}
 }
 */
+
+
+
+function tocaSom(idAudio) {
+  const elemento = document.querySelector(idAudio);
+  console.log(elemento);
+
+  if (!elemento || !elemento.play) {
+    alert("Botão clicado, configurado errado!");
+    return;
+  }
+
+  elemento.play();
+}
+
+
 const ListaDeTeclas = document.querySelectorAll(".tecla");
 
 let contador = 0;
